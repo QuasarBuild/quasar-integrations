@@ -1,0 +1,50 @@
+{
+  "name": "@quasar/integrations",
+  "version": "1.0.0",
+  "description": "TypeScript integrations package for Quasar treasury and payment workflows",
+  "main": "./dist/index.js",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "lint": "eslint src tests examples",
+    "format": "prettier --write .",
+    "typecheck": "tsc --noEmit",
+    "docs": "typedoc",
+    "clean": "rimraf dist"
+  },
+  "keywords": [
+    "stellar",
+    "soroban",
+    "payments",
+    "integrations",
+    "treasury",
+    "typescript"
+  ],
+  "author": "Quasar Maintainers",
+  "license": "MIT",
+  "dependencies": {
+    "@stellar/stellar-sdk": "^13.0.0",
+    "fastify": "^4.26.2",
+    "pino": "^8.19.0",
+    "zod": "^3.22.4"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.24",
+    "@typescript-eslint/eslint-plugin": "^7.1.0",
+    "@typescript-eslint/parser": "^7.1.0",
+    "eslint": "^8.57.0",
+    "prettier": "^3.2.5",
+    "rimraf": "^5.0.5",
+    "tsup": "^8.0.2",
+    "typedoc": "^0.25.10",
+    "typescript": "^5.3.3",
+    "vitest": "^1.3.1"
+  }
+}

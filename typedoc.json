@@ -1,0 +1,9 @@
+{
+  "entryPoints": ["src/index.ts"],
+  "out": "docs/api",
+  "plugin": [],
+  "excludeExternals": true,
+  "excludePrivate": true,
+  "hideGenerator": true,
+  "theme": "default"
+}
